@@ -20,23 +20,47 @@ Quantity
 7	Round block	-	1 No.
 
 
-Theory:
-•	A two way switch is installed near the first step of the stairs. The other two way switch is installed at the upper part where the stair ends.
-•	The light point is provided between first and last stair at an adequate location and height if the light is switched on by the lower switch. It can be switched off by the switch at the top or vice versa.
-•	The circuit can be used at the places like bed room where the person may  not  have  to  travel for switching off the light to the place from where the light is switched on.
-•	Two  numbers  of  two-way  switches  are  used  for  the  purpose.  The supply is given to the switch at the short circuited terminals.
-•	The  connection  to  the  light  point  is  taken  from  the  similar  short circuited  terminal  of  the   second  switch.   Order  two  independent terminals of each circuit are connected through  cables 
+THEORY
+
+A two-way switch is installed near the first step of the staircase, while another two-way switch is installed at the upper end of the staircase.
+
+The lamp is placed at a suitable location between the first and last steps.
+
+The lamp can be switched ON using either switch and switched OFF using the other switch.
+
+This arrangement is also useful in bedrooms, corridors, and other places where a light needs to be controlled from two different locations.
+
+Two SPDT (Single Pole Double Throw) switches are used in this circuit.
+
+The phase supply is connected to the common terminal of the first switch.
+
+The two traveller terminals of the first switch are connected to the corresponding traveller terminals of the second switch.
+
+The common terminal of the second switch is connected to the lamp, and the other terminal of the lamp is connected to neutral.
+
 PROCEDURE
-•  Place the accessories on the wiring board as per the circuit diagram.
-•  Place the P.V.C pipe and insert two wires into the P.V.C pipe.
-•	Take one wire connect one end to the phase side and other end to the middle point of SPDT switch 1
-•  Upper point of SPDT switch 1 is connected to the lower point of SPDT
-switch2.
-•  Lower point of SPDT 1 is connected to the upper point SPDT switch2.
-•	Another wire taken through a P.V.C pipe and middle point of SPDT switch 2 is connected to one end of the lamp holder.
-•  Another end of lamp holder is connected to neutral line.
-•  Screw the accessories on the board and switch on the supply.
-•  Circuit is tested for all possible combination of switch positions.
+
+Place the required accessories on the wiring board according to the circuit diagram.
+
+Fix the PVC pipes and insert the required wires through them.
+
+Connect the phase wire to the common terminal of SPDT switch 1.
+
+Connect the upper terminal of SPDT switch 1 to the lower terminal of SPDT switch 2.
+
+Connect the lower terminal of SPDT switch 1 to the upper terminal of SPDT switch 2.
+
+Connect the common terminal of SPDT switch 2 to one terminal of the lamp holder.
+
+Connect the other terminal of the lamp holder to the neutral supply.
+
+Fix all the accessories securely on the wiring board.
+
+Check the connections carefully before testing.
+
+Test the circuit by operating both switches in all possible combinations.
+
+DIRECT CONNECTION
 
 
 Direct connection: CIRCUIT DIAGRAM: 
