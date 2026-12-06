@@ -1,6 +1,7 @@
 # EXP-3
 EXPT NO: 3				STAIR CASE WIRING                     
-
+## Register Number : 212225240112
+## Name : RAGUL B
  
 AIM
  To control the status of the given lamp by using two–way switches. 
@@ -54,12 +55,5 @@ Tabulation:2
 <img width="1033" height="1024" alt="beee 3 5" src="https://github.com/user-attachments/assets/8d4be516-1153-42ed-9005-d5ad7c094899" />
 
 RESULT:
-DIRECT CONNECTION:
-<img width="1081" height="664" alt="image" src="https://github.com/user-attachments/assets/b0673da9-4d11-4360-8fe2-f62f6be7cbdf" />
-
-CROSS CONNECTION:
-<img width="1064" height="752" alt="image" src="https://github.com/user-attachments/assets/1c570cb6-0cd3-42e8-b1ea-38a0f226ee7a" />
-
-
 
 Thus the staircase wiring is connected and tested.
